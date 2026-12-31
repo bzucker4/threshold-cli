@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "js-tiktoken": "1.0.21",
-    "minimatch": "11.0.9",
+    "minimatch": "11.0.25",
     "yaml": "2.8.3"
   }
 }
